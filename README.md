@@ -85,7 +85,7 @@ Each chapter is a complete site: its own hero, narrative, content, interactive s
 ## Shared spine
 
 - **Index overlay** — reachable from every page through the header or the floating index control; focus-trapped, keyboard accessible, closes with `Esc`, supports `i` as a shortcut.
-- **Page transition** — four coloured panels slide over the page before internal navigation.
+- **Page transition** — a two-phase four-colour handoff: the panels fall over the outgoing study, then lift away from the incoming page. The arrival layer is CSS-only so the transition still reads even if a click handler is missed.
 - **Pointer** — a neutral ring/dot cursor with contextual labels. Disabled on touch and when reduced motion is requested.
 - **Motion system** — fixed easing tokens, intersection reveals and hand-tuned stagger. Images have a wiped scale reveal; titles rise in their own rhythm.
 - **Reduced motion** — CSS and JavaScript both respect `prefers-reduced-motion`.

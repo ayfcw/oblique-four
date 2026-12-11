@@ -262,9 +262,10 @@
       event.preventDefault();
       curtain.classList.add("is-active");
       document.documentElement.classList.add("is-leaving");
+      // Let all four panels finish their staggered fall before handing off.
       window.setTimeout(() => {
         window.location.href = url.href;
-      }, 700);
+      }, 900);
     });
   }
 

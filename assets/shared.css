@@ -989,6 +989,50 @@ html.is-leaving .o-cursor-label {
   opacity: 0;
 }
 
+/* ---------- arrival curtain ---------- */
+
+/* Every page opens with the same four-colour handoff. It is deliberately
+   CSS-only so the arrival still reads even if a click handler is missed. */
+.o-arrival {
+  position: fixed;
+  inset: 0;
+  z-index: 1450;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.o-arrival span {
+  display: block;
+  transform: translate3d(0, 0, 0);
+  animation: o-arrival-rise 0.78s var(--ease-in-out) 0.1s both;
+  will-change: transform;
+}
+
+.o-arrival span:nth-child(1) {
+  background: var(--c-forma);
+}
+
+.o-arrival span:nth-child(2) {
+  background: var(--c-pulse);
+  animation-delay: 0.14s;
+}
+
+.o-arrival span:nth-child(3) {
+  background: var(--c-hush);
+  animation-delay: 0.18s;
+}
+
+.o-arrival span:nth-child(4) {
+  background: var(--c-axis);
+  animation-delay: 0.22s;
+}
+
+@keyframes o-arrival-rise {
+  to { transform: translate3d(0, -101%, 0); }
+}
+
 /* ---------- next study / footer ---------- */
 
 .o-footer {
@@ -1229,5 +1273,9 @@ html.is-leaving .o-cursor-label {
 
   .js .rise > span {
     transform: none !important;
+  }
+
+  .o-arrival {
+    display: none;
   }
 }
