@@ -1,0 +1,412 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AXIS — Space Is the Interface</title>
+  <meta name="description" content="AXIS is a live spatial canvas for design teams. Model mass, test light, and question a building before it exists.">
+  <meta name="theme-color" content="#eef0eb">
+  <meta property="og:title" content="AXIS — Space Is the Interface">
+  <meta property="og:description" content="A live spatial canvas for design teams. Think before you draw.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230b0d0c'/%3E%3Cpath d='M32 10l20 44h-8l-4-9H24l-4 9h-8L32 10zm0 18l-5 12h10l-5-12z' fill='%232036ff'/%3E%3C/svg%3E">
+  <link rel="preload" href="../assets/fonts/InstrumentSans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fonts/AzeretMono.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/shared.css">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.replace('no-js','js');</script>
+</head>
+<body class="axis" data-base="../" data-chapter="04">
+  <a class="o-skip" href="#main">Skip to content</a>
+
+  <header class="o-header axis-header">
+    <a class="o-brand" href="../index.html" aria-label="OBLIQUE — return to the index">
+      <svg class="o-mark" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+        <circle cx="10" cy="10" r="8.4" stroke="currentColor" stroke-width="1.2"/>
+        <path d="M10 1.6a8.4 8.4 0 0 1 0 16.8V10z" fill="currentColor"/>
+        <circle cx="10" cy="10" r="2.2" fill="currentColor"/>
+      </svg>
+      <span class="o-brand__name">OBLIQUE<span class="o-brand__reg">®</span></span>
+    </a>
+    <p class="o-context"><span>STUDY 04</span><span class="o-context__name">AXIS</span></p>
+    <button class="o-menu-btn" type="button" data-menu-open>
+      <span class="o-menu-btn__label">Index</span>
+      <span class="o-menu-btn__dots" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+    </button>
+  </header>
+
+  <main id="main">
+    <section class="axis-hero" aria-labelledby="axis-title">
+      <div class="axis-hero__top wrap">
+        <span class="o-mono"><i class="axis-dot" aria-hidden="true"></i> AXIS® / SPATIAL DESIGN ENVIRONMENT</span>
+        <span class="o-mono">BUILD 0.9.4 / EARLY ACCESS</span>
+        <span class="o-mono">SHANGHAI / 31.23° N</span>
+      </div>
+
+      <div class="axis-hero__grid wrap">
+        <div class="axis-hero__copy">
+          <p class="axis-kicker" data-reveal="fade" data-delay="0.06">
+            Spatial intelligence for people who make places
+          </p>
+          <h1 class="axis-title" id="axis-title" data-rise-group>
+            <span class="axis-title__line"><span>Space</span></span>
+            <span class="axis-title__line"><span>is the</span></span>
+            <span class="axis-title__line"><span><em>interface.</em></span></span>
+          </h1>
+          <div class="axis-hero__intro" data-reveal data-delay="0.2">
+            <p>
+              AXIS is a live spatial canvas for architects and designers. Model mass,
+              test light, and ask questions of a building before it exists.
+            </p>
+            <p class="o-sc" lang="zh-CN">让空间先于图纸发生。一个会回答问题的工作台。</p>
+          </div>
+          <div class="axis-actions" data-reveal data-delay="0.28">
+            <a class="axis-btn" href="#access" data-magnetic data-cursor="Request access">
+              <span class="mag">Request early access <span aria-hidden="true">↗</span></span>
+            </a>
+            <a class="axis-textlink" href="#demo">See it think <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+
+        <div class="axis-app axis-app--hero" data-axis-app data-axis-theme="light" data-axis-auto="true" data-cursor="Orbit / click modes">
+          <div class="axis-app__bar">
+            <span class="axis-app__brand">AXIS <span>0.9.4</span></span>
+            <span class="axis-app__file">COURTYARD HOUSE / MODEL 04</span>
+            <span class="axis-app__live"><i aria-hidden="true"></i> LIVE</span>
+          </div>
+          <div class="axis-app__body">
+            <div class="axis-app__rail" aria-hidden="true">
+              <span class="is-active">M</span>
+              <span>P</span>
+              <span>L</span>
+              <span class="axis-app__rail-plus">+</span>
+            </div>
+            <div class="axis-app__viewport">
+              <canvas data-axis-canvas tabindex="0" role="img" aria-label="A live axonometric massing model of a courtyard house. Drag or use arrow keys to orbit."></canvas>
+              <span class="axis-app__coord axis-app__coord--tl" aria-hidden="true">X 12.40 / Y 08.28</span>
+              <span class="axis-app__coord axis-app__coord--br" aria-hidden="true">MASSING / 1:200</span>
+              <span class="axis-app__tag" aria-hidden="true">ATRIUM / +6.2 m</span>
+              <div class="axis-app__modes" role="group" aria-label="Hero model view">
+                <button type="button" data-axis-mode="mass" aria-pressed="true">Mass</button>
+                <button type="button" data-axis-mode="plan" aria-pressed="false">Plan</button>
+                <button type="button" data-axis-mode="light" aria-pressed="false">Light</button>
+              </div>
+              <span class="axis-app__orbit" aria-hidden="true">DRAG TO ORBIT</span>
+            </div>
+            <aside class="axis-app__inspector" aria-hidden="true">
+              <div class="axis-app__inspect-block">
+                <span>ACTIVE OBJECT</span>
+                <strong>Courtyard</strong>
+              </div>
+              <dl>
+                <div><dt>LEVEL</dt><dd>+0.00</dd></div>
+                <div><dt>AREA</dt><dd>42.6 m²</dd></div>
+                <div><dt>LIGHT</dt><dd>SE / 4.2h</dd></div>
+                <div><dt>MASS</dt><dd>78%</dd></div>
+              </dl>
+              <div class="axis-app__sun" aria-hidden="true">
+                <span>SUN PATH</span>
+                <i></i>
+              </div>
+            </aside>
+          </div>
+          <div class="axis-app__command" aria-hidden="true">
+            <span>⌘</span><span>Ask the model…</span><span class="axis-app__command-hint">TRY: CUT 18% MASS</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="axis-hero__strip wrap">
+        <span class="o-mono">01 / VOLUMETRIC CANVAS</span>
+        <span class="o-mono">02 / LIVE CONSTRAINTS</span>
+        <span class="o-mono">03 / SPATIAL COPILOT</span>
+        <span class="o-mono axis-hero__strip-note">One model. Three modes. Every decision visible.</span>
+      </div>
+
+      <div class="axis-hero__foot wrap">
+        <a class="axis-scroll" href="#demo">
+          <span class="o-mono">Scroll to test the model</span>
+          <span class="axis-scroll__line" aria-hidden="true"></span>
+        </a>
+        <span class="o-mono">NO RENDERS / ONLY DECISIONS</span>
+        <span class="o-mono">SHANGHAI <span data-clock="Asia/Shanghai">--:--</span> CST</span>
+      </div>
+    </section>
+
+    <div class="axis-workflow-band" aria-hidden="true">
+      <div class="axis-workflow-band__track">
+        <span>IMPORT</span><i>→</i><span>MODEL</span><i>→</i><span>TEST</span><i>→</i><span>DECIDE</span><i>→</i><span>SHARE</span><i>↺</i>
+        <span>IMPORT</span><i>→</i><span>MODEL</span><i>→</i><span>TEST</span><i>→</i><span>DECIDE</span><i>→</i><span>SHARE</span><i>↺</i>
+      </div>
+    </div>
+
+    <section class="axis-demo" id="demo" aria-labelledby="demo-title" data-quick-hide>
+      <div class="wrap">
+        <div class="axis-section-rail">
+          <span class="o-label">01 / THE MODEL</span>
+          <span class="o-mono">LIVE SANDBOX / BUILD 0.9.4</span>
+        </div>
+
+        <div class="axis-demo__head">
+          <h2 id="demo-title" data-reveal>A model you can<br><em>question.</em></h2>
+          <p data-reveal data-delay="0.08">
+            Drag the model. Change the mode. Ask the space what it is doing. This is not a
+            render — every line is a decision you can still change.
+          </p>
+        </div>
+
+        <div class="axis-demo__layout">
+          <div class="axis-demo__stage" data-axis-app data-axis-theme="dark" data-axis-auto="false">
+            <div class="axis-demo__stage-head">
+              <span class="o-mono">AXIS / COURTYARD HOUSE</span>
+              <span class="o-mono"><i class="axis-live-dot" aria-hidden="true"></i> MODEL LIVE</span>
+            </div>
+            <div class="axis-demo__canvas-wrap">
+              <canvas data-axis-canvas tabindex="0" role="img" aria-label="Interactive AXIS model. Drag or use arrow keys to orbit. Use the mode buttons to switch between mass, plan and light."></canvas>
+              <span class="axis-demo__coord" aria-hidden="true">X 12.40 / Y 08.28 / Z 06.20</span>
+              <div class="axis-demo__modes" role="group" aria-label="Model view">
+                <button type="button" data-axis-mode="mass" aria-pressed="true">01 / Mass</button>
+                <button type="button" data-axis-mode="plan" aria-pressed="false">02 / Plan</button>
+                <button type="button" data-axis-mode="light" aria-pressed="false">03 / Light</button>
+              </div>
+              <span class="axis-demo__drag" aria-hidden="true">DRAG TO ORBIT <i>↻</i></span>
+            </div>
+            <div class="axis-demo__stage-foot">
+              <span class="o-mono">MODEL / 04</span>
+              <span class="o-mono">SECTION B—B</span>
+              <span class="o-mono">1:200</span>
+            </div>
+          </div>
+
+          <aside class="axis-demo__panel">
+            <div class="axis-demo__panel-block">
+              <span class="o-mono">01 / MODE</span>
+              <p>See the same building as mass, plan or daylight.</p>
+              <div class="axis-demo__mode-note">
+                <span class="axis-demo__mode-slash" aria-hidden="true"></span>
+                <span data-axis-mode-label>MASS / VOLUME STUDY</span>
+              </div>
+            </div>
+
+            <div class="axis-demo__panel-block">
+              <span class="o-mono">02 / ASK</span>
+              <p>Try a spatial question. The model answers at the speed of thought.</p>
+              <div class="axis-prompts">
+                <button type="button" data-axis-prompt="atrium">Open the atrium <span aria-hidden="true">↗</span></button>
+                <button type="button" data-axis-prompt="sun">Test 4pm sun <span aria-hidden="true">↗</span></button>
+                <button type="button" data-axis-prompt="mass">Cut 18% mass <span aria-hidden="true">↗</span></button>
+                <button type="button" data-axis-prompt="reset">Reset the model <span aria-hidden="true">↺</span></button>
+              </div>
+              <p class="axis-demo__status" data-axis-status role="status" aria-live="polite">MODEL READY / AWAITING INPUT</p>
+            </div>
+
+            <div class="axis-demo__panel-block axis-demo__panel-block--meta">
+              <span class="o-mono">A NOTE ON RENDERS</span>
+              <p>No pictures were harmed in the making of this decision.</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="axis-capabilities" aria-labelledby="capabilities-title">
+      <div class="wrap">
+        <div class="axis-section-rail">
+          <span class="o-label">02 / CAPABILITIES</span>
+          <span class="o-mono">THINK / TEST / SHARE</span>
+        </div>
+
+        <div class="axis-cap__head">
+          <h2 id="capabilities-title" data-reveal>The space between<br><em>an idea and a building.</em></h2>
+          <p data-reveal data-delay="0.08">
+            Three instruments, one conversation. AXIS keeps the model close enough to argue
+            with and honest enough to trust.
+          </p>
+        </div>
+
+        <div class="axis-cap__grid">
+          <article class="axis-cap-card axis-cap-card--canvas" data-reveal="fade" data-delay="0.04">
+            <div class="axis-cap-card__top">
+              <span class="o-mono">01 / CANVAS</span>
+              <span class="o-mono">LIVE</span>
+            </div>
+            <h3>Volumetric canvas</h3>
+            <p>Draw, extrude and walk a model without leaving the page. Mass is the first draft — not a render.</p>
+            <div class="axis-diagram axis-diagram--iso" aria-hidden="true">
+              <svg viewBox="0 0 520 230" fill="none">
+                <g class="diagram-grid">
+                  <path d="M20 178 258 58l242 120-242 50L20 178Z"/>
+                  <path d="M46 164 258 58l242 120M72 150l216-92M98 136l196-80M124 122l176-60"/>
+                  <path d="M258 58v166M136 118v105M382 118v105"/>
+                </g>
+                <g class="diagram-mass">
+                  <path d="M194 132 258 100l62 31-62 33-64-32Zm0 0v48l64 34 62-34v-49"/>
+                  <path d="M194 132v48l64 34 62-34v-49M258 100v66" />
+                  <path d="m280 94 34-17 44 23-34 18-44-24Zm0 0v42l44 23 34-23V94"/>
+                  <path d="m300 62 30-15 38 20-30 15-38-20Zm0 0v34l38 19 30-19V62"/>
+                </g>
+                <g class="diagram-nodes">
+                  <circle cx="258" cy="132" r="3.2"/>
+                  <circle cx="280" cy="118" r="2.4"/>
+                  <circle cx="324" cy="82" r="2.4"/>
+                  <path d="M258 132v56M280 118v44M324 82v32"/>
+                </g>
+                <text x="20" y="218">MASS / 04</text>
+                <text x="420" y="218">AXONOMETRIC</text>
+              </svg>
+            </div>
+          </article>
+
+          <article class="axis-cap-card axis-cap-card--constraints" data-reveal="fade" data-delay="0.08">
+            <div class="axis-cap-card__top">
+              <span class="o-mono">02 / CONSTRAINTS</span>
+              <span class="o-mono">SYNCED</span>
+            </div>
+            <h3>Live constraints</h3>
+            <p>Daylight, circulation and budget stay in the room. Change a value and watch the spatial consequences move.</p>
+            <div class="axis-diagram axis-diagram--constraints" aria-hidden="true">
+              <svg viewBox="0 0 380 230" fill="none">
+                <path class="constraint-line" d="M190 120 70 50M190 120l120-70M190 120 80 194M190 120l116 74"/>
+                <path class="constraint-line constraint-line--pulse" d="M190 120 70 50M190 120l120-70M190 120 80 194M190 120l116 74"/>
+                <circle class="constraint-hub" cx="190" cy="120" r="34"/>
+                <circle class="constraint-hub-dot" cx="190" cy="120" r="7"/>
+                <circle class="constraint-node" cx="70" cy="50" r="9"/>
+                <circle class="constraint-node" cx="310" cy="50" r="9"/>
+                <circle class="constraint-node" cx="80" cy="194" r="9"/>
+                <circle class="constraint-node" cx="306" cy="194" r="9"/>
+                <text x="42" y="30">LIGHT</text>
+                <text x="284" y="30">SQM</text>
+                <text x="20" y="216">FLOW</text>
+                <text x="272" y="216">COST</text>
+                <text x="156" y="124">LIVE</text>
+              </svg>
+            </div>
+          </article>
+
+          <article class="axis-cap-card axis-cap-card--copilot" data-reveal="fade" data-delay="0.12">
+            <div class="axis-cap-card__content">
+              <div class="axis-cap-card__top">
+                <span class="o-mono">03 / COPILOT</span>
+                <span class="o-mono">ASK ANYTHING</span>
+              </div>
+              <h3>Talk to the space.</h3>
+              <p>“Where does the afternoon light pool?” “What does the atrium cost us in floor area?” Ask in plain language; get an answer in space.</p>
+              <div class="axis-copilot__query">
+                <span>⌘</span><span>What does the courtyard give back?</span><span>↵</span>
+              </div>
+              <p class="axis-copilot__answer">It gives every room a second horizon. <span>KEEP IT →</span></p>
+            </div>
+            <div class="axis-diagram axis-diagram--copilot" aria-hidden="true">
+              <svg viewBox="0 0 480 260" fill="none">
+                <rect class="copilot-frame" x="20" y="20" width="440" height="38"/>
+                <text x="38" y="44">ASK THE MODEL</text>
+                <text x="262" y="44">⌘ ↵</text>
+                <path class="copilot-path" d="M250 58v48"/>
+                <rect class="copilot-chip" x="112" y="106" width="276" height="34"/>
+                <text x="128" y="127">“What does the courtyard give back?”</text>
+                <path class="copilot-path" d="M250 140v30"/>
+                <path class="copilot-branch" d="M250 170 104 214M250 170l146 44M250 170v44"/>
+                <circle class="copilot-node" cx="104" cy="218" r="4"/>
+                <circle class="copilot-node" cx="250" cy="218" r="4"/>
+                <circle class="copilot-node" cx="396" cy="218" r="4"/>
+                <text x="44" y="242">LIGHT</text>
+                <text x="222" y="242">SQUARE M</text>
+                <text x="356" y="242">FEELING</text>
+              </svg>
+            </div>
+          </article>
+        </div>
+
+        <div class="axis-flow">
+          <span class="o-mono">THE WORKFLOW</span>
+          <div class="axis-flow__step"><span>01</span>IMPORT <em>.ifc / .dwg / .glb</em></div>
+          <i aria-hidden="true">→</i>
+          <div class="axis-flow__step"><span>02</span>MODEL <em>mass / plan / light</em></div>
+          <i aria-hidden="true">→</i>
+          <div class="axis-flow__step"><span>03</span>DECIDE <em>together / live</em></div>
+          <i aria-hidden="true">→</i>
+          <div class="axis-flow__step"><span>04</span>SHARE <em>one source of truth</em></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="axis-access" id="access" aria-labelledby="access-title" data-quick-hide>
+      <div class="wrap">
+        <div class="axis-access__rail">
+          <span class="o-label" style="--accent:var(--orange)">03 / ACCESS</span>
+          <span class="o-mono">EARLY ACCESS / COHORT 01 / 2028</span>
+        </div>
+        <div class="axis-access__grid">
+          <div class="axis-access__copy">
+            <h2 id="access-title" data-reveal>See the<br>space <em>first.</em></h2>
+            <p class="axis-access__lead" data-reveal data-delay="0.08">
+              Pictures persuade. Models decide. AXIS is being built with a small cohort of
+              architects, urbanists and designers. Bring a real project; we will bring the
+              model.
+            </p>
+            <p class="o-sc axis-access__cn" lang="zh-CN" data-reveal data-delay="0.12">
+              先看见空间，再决定它的形状。
+            </p>
+            <ul class="axis-access__list" data-reveal data-delay="0.16">
+              <li><span class="o-mono">01</span>Early builds for Mac &amp; Web</li>
+              <li><span class="o-mono">02</span>Import IFC, DWG and GLB</li>
+              <li><span class="o-mono">03</span>Direct line to the team</li>
+            </ul>
+          </div>
+
+          <div class="axis-access__panel" data-reveal="fade" data-delay="0.1">
+            <div class="axis-access__panel-head">
+              <span class="o-mono">REQUEST / 2028</span>
+              <span class="axis-access__mark" aria-hidden="true">A</span>
+            </div>
+            <h3>Request early access.</h3>
+            <p>Tell us where to find you when the next model is ready.</p>
+            <form class="axis-form" data-waitlist novalidate>
+              <label for="axis-email">WORK EMAIL</label>
+              <div class="axis-form__row">
+                <input id="axis-email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="you@studio.com" required aria-describedby="axis-email-help axis-email-error">
+                <button class="axis-form__submit" type="submit" aria-label="Request early access">
+                  <span aria-hidden="true">↗</span>
+                </button>
+              </div>
+              <p class="axis-form__help" id="axis-email-help">One email when the cohort opens. No renders, no spam.</p>
+              <p class="axis-form__error" id="axis-email-error" data-form-error hidden></p>
+              <p class="axis-form__note">Concept prototype. No data leaves this page.</p>
+            </form>
+            <div class="axis-access__success" data-form-success hidden role="status">
+              <span class="o-mono">REQUEST LOGGED / DEMO</span>
+              <p>You're on the list. This is a concept prototype, so nothing was actually sent.</p>
+              <button type="button" data-form-reset>Add another address</button>
+            </div>
+            <div class="axis-access__panel-foot">
+              <span class="o-mono">AXIS / BUILD 0.9.4</span>
+              <span class="o-mono">SHANGHAI — LISBON — ONLINE</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="axis-access__word" aria-hidden="true">AXIS</div>
+    </section>
+
+    <footer class="o-footer axis-footer">
+      <div class="wrap">
+        <a class="o-next" href="../forma/index.html" style="--next-accent:var(--c-forma);--next-font:'Bodoni Moda',serif">
+          <span class="o-next__meta">RETURN TO STUDY / 01 — ARCHITECTURE &amp; ADAPTIVE REUSE</span>
+          <span class="o-next__row">
+            <span class="o-next__name">FORMA</span>
+            <span class="o-next__arrow" aria-hidden="true">→</span>
+          </span>
+        </a>
+        <div class="o-foot">
+          <span>AXIS® — Spatial design environment<br>Build 0.9.4 / Early access</span>
+          <span>Study 04 of OBLIQUE. <a href="../index.html">Return to index</a></span>
+          <span>No frameworks; local type &amp; Vanilla JS.<br>© <span data-year>2026</span> OBLIQUE</span>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <script src="../assets/shared.js" defer></script>
+  <script src="main.js" defer></script>
+</body>
+</html>

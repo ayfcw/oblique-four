@@ -1,0 +1,19 @@
+# OS / editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.tmp
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# Dependency installs (the site itself has no build step)
+node_modules/
+.LSOverride
+
+# Test / tooling cache
+.taste-skill/
+shots/
